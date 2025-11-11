@@ -1,0 +1,11 @@
+CXX = clang++
+CXX_FLAGS = -std=c++20 -I ../include/
+
+TARGET = neural
+OBJS = main.o matrix.o neural_network.o nn_file.o mnist.o cost_func.o
+
+$(TARGET): $(OBJS)
+	$(CXX) $(CXX_FLAGS) -o $(TARGET) $(OBJS)
+
+%.o: ../%.cpp
+	$(CXX) $(CXX_FLAGS) -c $< -o $@

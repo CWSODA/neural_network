@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/admin/c_projects/year2_projects/neural_network/build/cmake_install.cmake",
+		"/Users/admin/c_projects/year2_projects/neural_network/build/imgui/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

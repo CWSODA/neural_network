@@ -1,0 +1,7 @@
+/Users/admin/c_projects/year2_projects/neural_network/build/CMakeFiles/glad.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/CMakeFiles/neural.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/CMakeFiles/edit_cache.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/CMakeFiles/rebuild_cache.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/imgui/CMakeFiles/imgui.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/imgui/CMakeFiles/edit_cache.dir
+/Users/admin/c_projects/year2_projects/neural_network/build/imgui/CMakeFiles/rebuild_cache.dir
