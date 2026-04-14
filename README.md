@@ -13,3 +13,5 @@ Basic multi-perceptron neural network
 
 Drawer is currently in a really badly designed header file.
 main() function does not have a functioning way to select between training and the MNIST drawer
+
+![alt text](https://github.com/CWSODA/neural_network/blob/main/drawer_ss.png)
